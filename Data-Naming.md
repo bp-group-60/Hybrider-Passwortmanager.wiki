@@ -25,3 +25,4 @@ this is a website's login information in its plain form.
 ###  webAddress
 plain address which is shown in a Password's detailed view
 # other naming conventions
+### encryptionKey? ...
