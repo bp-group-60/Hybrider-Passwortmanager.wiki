@@ -1,0 +1,27 @@
+# User Data
+Hybrider-Passwortmanager uses uniform naming of variables for user data in order to illustrate the expected data at the appropriate places at any time. These are directly related to the entities of the database
+
+## User Entity
+### userName
+this is just a user identifier, which is always in plain text.
+### userPassword
+this is used to generate a encryption key.
+* hashedUserPassword
+  * this is used to confirm a user has given the correct password, it's also stored in the database
+
+> notice: hashedUserPassword and the generated encryption key aren't originate from the same procedure
+
+## Website Entity
+### websiteName
+this is just a website identifier, which is always in plain text.
+### loginName
+this is a websites login information which is always in plain text.
+### loginPassword
+this is a website's login information which is in its plain form.
+* encryptedLoginPassword
+  * this is an encrypted instance of a loginPassword stored in the database
+
+## Url Entity
+###  webAddress
+plain address which is shown in a Password's detailed view
+# other naming conventions
