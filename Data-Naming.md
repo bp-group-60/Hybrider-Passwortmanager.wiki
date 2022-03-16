@@ -17,7 +17,7 @@ this is just a website identifier, which is always in plain text.
 ### loginName
 this is a websites login information which is always in plain text.
 ### loginPassword
-this is a website's login information which is in its plain form.
+this is a website's login information in its plain form.
 * encryptedLoginPassword
   * this is an encrypted instance of a loginPassword stored in the database
 
