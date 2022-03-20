@@ -16,4 +16,4 @@ Hybrider-Passwotmanager does this by:
 
 The graphic shows how the languages communicate with each other:
 
-[![](https://github.com/bp-group-60/Hybrider-Passwortmanager/blob/dev/App_Schnittstellen-Graph.png)](https://github.com/bp-group-60/Hybrider-Passwortmanager/blob/dev/App_Schnittstellen-Graph.png)
+[![](https://raw.githubusercontent.com/bp-group-60/Hybrider-Passwortmanager/dev/App_Schnittstellen-Graph.png)](https://raw.githubusercontent.com/bp-group-60/Hybrider-Passwortmanager/dev/App_Schnittstellen-Graph.png)
