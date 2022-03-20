@@ -11,7 +11,7 @@ this is used to generate a encryption key.
 
 > notice: hashedUserPassword and the generated encryption key aren't originate from the same procedure
 ### email
-left over of not implemented functions
+left over of dummy plain identifier
 ## Website Entity
 ### websiteName
 this is just a website identifier, which is always in plain text.
