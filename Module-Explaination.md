@@ -13,9 +13,10 @@ This module is compiled from C into webassembly and Javascript. The javascript i
 ### C-Modul
 This segment is managing all executions about the encryption. Hashing, en- and decryption is here and is triggered from the Java-section.
 Hashing is mostly used for the masterpassword verification and the en- and decryption is used for the application passwords.
+Scrypt is used for hashing and AES-256 CBC for encryption
 
 ### Java
-This module is the Datamanager of the app. Here, all information are coming together. All informations from and to Javascript are pulled from here. The Java-Datamanager is then getting or setting the information in the database. If the information has to be crypted, it also is triggered by the Java-module and sending the data to the C-modul for the encryption.
+This module is the Datamanager of the app. Here, all information are coming together. All informations from and to Javascript are pulled from here. The Java-Datamanager is then getting or setting the information in the database. If the information has to be crypted, it also is triggered by the Java-module and sending the data to the c-modul for the encryption.
 
 ### Database
 This Room-Database is storing all information for the whole app regarding the user-login and password-manager.
