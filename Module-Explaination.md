@@ -1,4 +1,4 @@
-Hybrider-Passwotmanager is devided into 5 segments.
+Hybrider-Passwortmanager is devided into 5 segments.
 Each of it has it own workplace, purpose and language
 
 ## Overview
