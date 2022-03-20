@@ -28,12 +28,19 @@ plain address which is shown in a Password's detailed view
 
 
 # Crypto Entity
-### encryptionKey?
+### salt
+salt for encryption is located in the first 16 Bytes of the stored masterpassword in database.
+
 
 ### associatedData
 
 ### tag_len
 
 ### IV 
-this is the InitialVector - it is used for the masterpassword security aspect
+this is the InitialVector - it is used for the masterpassword security aspect and encryption of passwords
 * iv-list includes all IVs - necessary for security reasons
+
+
+# Database Entity
+### dao
+Data-Access-Objects - conventional name in Room-Database
