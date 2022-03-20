@@ -36,7 +36,7 @@ salt for encryption is located in the first 16 Bytes of the stored masterpasswor
 
 ### tag_len
 
-### IV 
+### iv 
 this is the InitialVector - it is used for the masterpassword security aspect and encryption of passwords
 * iv-list includes all IVs - necessary for security reasons
 
