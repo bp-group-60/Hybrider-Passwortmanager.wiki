@@ -12,6 +12,7 @@ This module is compiled from C into webassembly and Javascript. The javascript i
 
 ### C-Modul
 This segment is managing all executions about the encryption. Hashing, en- and decryption is here and is triggered from the Java-section.
+Hashing is mostly used for the masterpassword verification and the en- and decryption is used for the application passwords.
 
 ### Java
 This module is the Datamanager of the app. Here, all information are coming together. All informations from and to Javascript are pulled from here. The Java-Datamanager is then getting or setting the information in the database. If the information has to be crypted, it also is triggered by the Java-module. and sending the data to the C-modul for the encryption.
