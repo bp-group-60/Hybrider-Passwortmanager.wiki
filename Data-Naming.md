@@ -28,4 +28,12 @@ plain address which is shown in a Password's detailed view
 
 
 # Crypto Entity
-### encryptionKey? ...
+### encryptionKey?
+
+### associatedData
+
+### tag_len
+
+### IV 
+this is the InitialVector - it is used for the masterpassword security aspect
+* iv-list includes all IVs - necessary for security reasons
