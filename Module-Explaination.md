@@ -21,3 +21,4 @@ This module is the Datamanager of the app. Here, all information are coming toge
 ### Database
 This Room-Database is storing all information for the whole app regarding the user-login and password-manager.
 Here are 3 tables, which are in use. One table is holding information about user, email and master-password (encrypted). The other 2 tables are for the password management holding information about application, URLs, username and password.
+[![](https://developer.android.com/images/training/data-storage/room_architecture.png)](https://developer.android.com/images/training/data-storage/room_architecture.png)
