@@ -27,7 +27,7 @@ this is a website's login information in its plain form.
 plain address which is shown in a Password's detailed view
 
 
-# Crypto Entity
+# Crypto
 ### salt
 salt for encryption is located in the first 16 Bytes of the stored masterpassword in database.
 
