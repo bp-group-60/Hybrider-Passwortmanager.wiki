@@ -15,8 +15,8 @@ This segment is managing all executions about the encryption. Hashing, en- and d
 Hashing is mostly used for the masterpassword verification and the en- and decryption is used for the application passwords.
 
 ### Java
-This module is the Datamanager of the app. Here, all information are coming together. All informations from and to Javascript are pulled from here. The Java-Datamanager is then getting or setting the information in the database. If the information has to be crypted, it also is triggered by the Java-module. and sending the data to the C-modul for the encryption.
+This module is the Datamanager of the app. Here, all information are coming together. All informations from and to Javascript are pulled from here. The Java-Datamanager is then getting or setting the information in the database. If the information has to be crypted, it also is triggered by the Java-module and sending the data to the C-modul for the encryption.
 
-### Databsae
+### Database
 This Room-Database is storing all information for the whole app regarding the user-login and password-manager.
-Here are 3 tables, which are in use. One table is holding information about user, email and masterpassword (encrypted). The other 2 tables are for the password management holding information about application, URLs, username and password.
+Here are 3 tables, which are in use. One table is holding information about user, email and master-password (encrypted). The other 2 tables are for the password management holding information about application, URLs, username and password.
