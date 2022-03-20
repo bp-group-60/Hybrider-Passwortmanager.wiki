@@ -41,6 +41,6 @@ this is the InitialVector - it is used for the masterpassword security aspect an
 * iv-list includes all IVs - necessary for security reasons
 
 
-# Database Entity
+# Database
 ### dao
 Data-Access-Objects - conventional name in Room-Database
