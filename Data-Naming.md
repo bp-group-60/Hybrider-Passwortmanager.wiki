@@ -22,7 +22,7 @@ this is a website's login information in its plain form.
 * encryptedLoginPassword
   * this is an encrypted instance of a loginPassword stored in the database
 
-## Url Entity
+## URL Entity
 ###  webAddress
 plain address which is shown in a Password's detailed view
 # other naming conventions
