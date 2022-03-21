@@ -21,6 +21,8 @@ Scrypt is used for masterpassword-hashing, PBKDF2 with HMAC-SHA3-256 to generate
 > The master password is derived 2 times with different algorithms. One with Scrypt of 64 bytes long as result to store in the database and the other one with PBKDF2-HMAC-SHA3(256) of 32 bytes long for encryption key. The latter isn’t stored in the database. Both algorithms use the same random generated salt.
 >  The password entries that the user wants to save will be encrypted with AES-GCM-256. The username and website name together will be used as additional associated data (aad) in the process to increase the grade of authentication. Initialization Vector(IV) of 12 bytes is unique for each entry.
 
+> External Libraries: precompiled openSSL
+
 > Path: app/src/main/cpp
 
 ### Java
