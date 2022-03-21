@@ -26,7 +26,7 @@ Scrypt is used for masterpassword-hashing, PBKDF2 with HMAC-SHA3-256 to generate
 > Path: app/src/main/cpp
 
 ### Java
-This module is the Datamanager of the app. Here, all information are coming together. All informations from and to Javascript are pulled from here. The Java-Datamanager is then getting or setting the information in the database. If the information has to be crypted, it also is triggered by the Java-module and sending the data to the c-modul for the encryption.
+This module is the Dataflow-Manager of the app. Here, all information are coming together. All informations from and to Javascript are pulled from here. The Java-Datamanager is then getting or setting the information in the database. If the information has to be crypted, it also is triggered by the Java-module and sending the data to the c-modul for the encryption.
 > Path: app/src/main/java/tu/bp21/passwortmanager
 
 ### Database
