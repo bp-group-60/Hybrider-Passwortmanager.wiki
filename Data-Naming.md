@@ -33,6 +33,7 @@ plain address which is shown in a Password's detailed view
 
 ### aad or associated data or additional associated data:
 a variable used in AES-GCM-256 for authentication. It is not stored in the database
+in current implementation, the username and websiteName together are used as aad
 
 ### iv 
 this is the InitialVector - Initialization Vector of 12 randomized bytes used in AES-GCM-256. Stored at the first 12 bytes of the encrypted password entry in the database
