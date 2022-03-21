@@ -1,4 +1,4 @@
-* Every unit tests are android instrumented tests under ****/src/androidTest/****
+* Every unit tests are android instrumented tests under **/src/androidTest/**
 * Tests with static final attributes can be modified to suit the implementation.
 
 
