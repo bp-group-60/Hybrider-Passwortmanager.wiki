@@ -5,16 +5,17 @@ Each of it has it own workplace, purpose and language
 [![](https://raw.githubusercontent.com/bp-group-60/Hybrider-Passwortmanager/dev/App_Schnittstellen-Graph.png)](https://raw.githubusercontent.com/bp-group-60/Hybrider-Passwortmanager/dev/App_Schnittstellen-Graph.png)
 
 ### Javascript
+> Path: app/src/main/assets/src/js
 This segment is responsible for the frontend view and data representation for the user. The login and regist actions and the password-manager page is shown here. Javascript is sending or requesting all data from the Javascript_Interface in Java. Therefore, all data between these 2 modules are in plaintext. Javascript is managing the request from the user about create or login into account; create, edit and delete passwords regarding the user.
 > External Libraries: OnsenUI
 
-> Path: app/src/main/assets/src/js
 
 ### Webassembly
-This module is compiled from C into webassembly and Javascript. The javascript is imported into the password-manager page and is used in the add/edit password view. Here, the Webassembly is triggered for username/password generation or getting the password and showing in a separate text-field
 > Path: app/src/main/assets/src/webassembly
+This module is compiled from C into webassembly and Javascript. The javascript is imported into the password-manager page and is used in the add/edit password view. Here, the Webassembly is triggered for username/password generation or getting the password and showing in a separate text-field
 
 ### C-Modul
+> Path: app/src/main/cpp
 This segment is managing all executions about the encryption. Hashing, en- and decryption is here and is triggered from the Java-section.
 Hashing is mostly used for the masterpassword verification and the en- and decryption is used for the application passwords.
 Scrypt is used for masterpassword-hashing, PBKDF2 with HMAC-SHA3-256 to generate encryption key and AES-256 GCM for encryption
@@ -23,14 +24,12 @@ Scrypt is used for masterpassword-hashing, PBKDF2 with HMAC-SHA3-256 to generate
 
 > External Libraries: precompiled openSSL
 
-> Path: app/src/main/cpp
-
 ### Java
-This module is the Dataflow-Manager of the app. Here, all information are coming together. All informations from and to Javascript are pulled from here. The Java-Datamanager is then getting or setting the information in the database. If the information has to be crypted, it also is triggered by the Java-module and sending the data to the c-modul for the encryption.
 > Path: app/src/main/java/tu/bp21/passwortmanager
+This module is the Dataflow-Manager of the app. Here, all information are coming together. All informations from and to Javascript are pulled from here. The Java-Datamanager is then getting or setting the information in the database. If the information has to be crypted, it also is triggered by the Java-module and sending the data to the c-modul for the encryption.
 
 ### Database
+> Path: app/src/main/java/tu/bp21/passwortmanager/db
 This Room-Database is storing all information for the whole app regarding the user-login and password-manager.
 Here are 3 tables, which are in use. One table is holding information about user, email and master-password (encrypted). The other 2 tables are for the password management holding information about application, URLs, username and password.
 [![](https://developer.android.com/images/training/data-storage/room_architecture.png)](https://developer.android.com/images/training/data-storage/room_architecture.png)
-> Path: app/src/main/java/tu/bp21/passwortmanager/db
