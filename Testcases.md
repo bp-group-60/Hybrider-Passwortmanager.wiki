@@ -1,10 +1,10 @@
-* Every unit tests are android instrumented tests under /src/androidTest/
+* Every unit tests are android instrumented tests under **/src/androidTest/**
 * Tests with static final attributes can be modified to suit the implementation.
 
 
 ## Functionality tests with junit5:
->* Java classes with functionality under /src/main/java/ have a test class that has its name as the respective name of the class to be tested with “Test” as ending.
->* Parameterized Tests for Javascript Interface classes under /src/main/java/js_interfaces/interfaces/ use csv files under /src/androidTest/resources/ as input for the parameters to simulate the input from UI with different cases. Parameter displayCase is only used as a way to show the case name at the test result.
+>* Java classes with functionality under **/src/main/java/** have a test class that has its name as the respective name of the class to be tested with “Test” as ending.
+>* Parameterized Tests for Javascript Interface classes under **/src/main/java/js_interfaces/interfaces/** use csv files under **/src/androidTest/resources/** as input for the parameters to simulate the input from UI with different cases. Parameter displayCase is only used as a way to show the case name at the test result.
 
 ## UI automated tests:
 >* UI is tested using Espresso Web and the tests can be found under the ui folder.
