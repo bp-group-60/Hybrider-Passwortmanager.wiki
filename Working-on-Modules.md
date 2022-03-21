@@ -21,7 +21,7 @@ SCRYPT_PARAM_N  : the parameter N in scrypt but as power of 2. Will be calculate
 SCRYPT_PARAM_R  : the parameter R in scrypt
 SCRYPT_PARAM_R  : the parameter P in scrypt
 ```
-
+Users which were created under the specific values of N, P and R parameters can only be accessed on the same value of the parameters.
 The total ram cost of scrypt algorithm is calculated as 128 * 2^n * r * p bytes. If this exceeds 600 MB on Android Studio emulator, the algorithm may fail due to low ram resources on the emulator.
 
 ```sh
