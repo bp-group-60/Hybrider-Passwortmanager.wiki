@@ -15,7 +15,7 @@ Hybrider-Passwortmanager does this by:
 
 The graphic shows how the languages communicate with each other:
 
-[![](https://raw.githubusercontent.com/bp-group-60/Hybrider-Passwortmanager/dev/images/App_Schnittstellen-Graph.png)](https://raw.githubusercontent.com/bp-group-60/Hybrider-Passwortmanager/dev/images/App_Schnittstellen-Graph.png)
+[![](https://raw.githubusercontent.com/bp-group-60/Hybrider-Passwortmanager/main/images/App_Schnittstellen-Graph.png)](https://raw.githubusercontent.com/bp-group-60/Hybrider-Passwortmanager/main/images/App_Schnittstellen-Graph.png)
 
 ## How is the User-Experience in the Hybrider-Passwortmanager?
 After starting the app on the phone, there is a login screen. If you dont have any account, you can create one using the register site and insert your username, email and masterpassword. The masterpassword will be hashed and used for verification during the login process. After a successful login, the user can see his password list with the application name and the username, which has been used there. The user is capable to add new passwords or select an entry. Adding a password requires an application name, a username and password. The app supports generating passwords to you. Optional the user can add URLs to the password entry.<br>
