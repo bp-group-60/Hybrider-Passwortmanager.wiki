@@ -12,4 +12,4 @@
 >* Tests under AppHTMLTest class are executed under a given order to save resources and avoid repeating a certain process.
 
 ## Problem with tests
-> Tests might be failed on old phones due to phone’s performance. Try to increase the static final int delay attribute to solve the problem. 
+Tests might be failed on old phones due to phone’s performance. Try to increase the static final int delay attribute to solve the problem. 
