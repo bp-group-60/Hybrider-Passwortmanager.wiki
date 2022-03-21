@@ -7,6 +7,7 @@ Each of it has it own workplace, purpose and language
 ### Javascript
 This segment is responsible for the frontend view and data representation for the user. The login and regist actions and the password-manager page is shown here. Javascript is sending or requesting all data from the Javascript_Interface in Java. Therefore, all data between these 2 modules are in plaintext. Javascript is managing the request from the user about create or login into account; create, edit and delete passwords regarding the user.
 > External Libraries: OnsenUI
+
 > Path: app/src/main/assets/src/js
 
 ### Webassembly
