@@ -32,8 +32,8 @@ plain address which is shown in a Password's detailed view
 16 randomized bytes, used for password hash and encryption key generation, stored at the first 16 bytes of the hashed master password in the database
 
 ### aad or associated data or additional associated data:
-a variable used in AES-GCM-256 for authentication. It is not stored in the database
-in current implementation, the username and websiteName together are used as aad
+a variable used in AES-GCM-256 for authentication. It is not stored in the database.
+In current implementation, the username and websiteName together are used as aad
 
 ### iv 
 this is the InitialVector - Initialization Vector of 12 randomized bytes used in AES-GCM-256. Stored at the first 12 bytes of the encrypted password entry in the database
