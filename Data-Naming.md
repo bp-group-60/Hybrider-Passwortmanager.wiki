@@ -36,7 +36,7 @@ a variable used in AES-GCM-256 for authentication. It is not stored in the datab
 
 ### iv 
 this is the InitialVector - Initialization Vector of 12 randomized bytes used in AES-GCM-256. Stored at the first 12 bytes of the encrypted password entry in the database
-* iv-list includes all InitialVector - necessary for security reasons
+* iv-list includes all InitialVector under the same encryption key - necessary for security reasons
 
 ### tag
 The tag of 16 bytes generated after the encryption in AES-GCM-256 and stored in the last 16 bytes of the encrypted password entry in the database, is used to verify the authentication at the decryption process.
