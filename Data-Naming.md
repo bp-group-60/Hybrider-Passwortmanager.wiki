@@ -27,19 +27,21 @@ this is a website's login information in its plain form.
 plain address which is shown in a Password's detailed view
 
 
-# Crypto
+# Cryptography
 ### salt
-salt for encryption is located in the first 16 Bytes of the stored masterpassword in database.
+16 randomized bytes, used for password hash and encryption key generation, stored at the first 16 bytes of the hashed master password in the database
 
-
-### associatedData
-
-### tag_len
+### aad or associated data or additional associated data:
+a variable used in AES-GCM-256 for authentication. It is not stored in the database
 
 ### iv 
-this is the InitialVector - it is used for the masterpassword security aspect and encryption of passwords
-* iv-list includes all IVs - necessary for security reasons
+this is the InitialVector - Initialization Vector of 12 randomized bytes used in AES-GCM-256. Stored at the first 12 bytes of the encrypted password entry in the database
+* iv-list includes all InitialVector - necessary for security reasons
 
+### tag
+The tag of 16 bytes generated after the encryption in AES-GCM-256 and stored in the last 16 bytes of the encrypted password entry in the database, is used to verify the authentication at the decryption process.
+
+> len means length in c
 
 # Database
 ### dao
